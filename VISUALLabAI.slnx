@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/VISUALLabAI.Application.Tests/VISUALLabAI.Application.Tests.csproj" />
+    <Project Path="tests/VISUALLabAI.Infrastructure.Tests/VISUALLabAI.Infrastructure.Tests.csproj" />
+  </Folder>
+  <Project Path="VISUALLabAI.Application/VISUALLabAI.Application.csproj" />
+  <Project Path="visuallabai.client/visuallabai.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="VISUALLabAI.Domain/VISUALLabAI.Domain.csproj" />
+  <Project Path="VISUALLabAI.Infrastructure/VISUALLabAI.Infrastructure.csproj" />
+  <Project Path="VISUALLabAI.Server/VISUALLabAI.Server.csproj" />
+</Solution>

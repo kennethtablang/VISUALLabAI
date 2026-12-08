@@ -1,0 +1,21 @@
+@host = http://localhost:5005
+
+### Sidebar tree
+GET {{host}}/api/nav/tree
+Accept: application/json
+
+### Topic detail
+GET {{host}}/api/topics/dsa/bubble-sort
+Accept: application/json
+
+### Bubble Sort steps
+POST {{host}}/api/visualize/dsa.sorting.bubble/steps
+Content-Type: application/json
+
+{ "array": [5, 2, 8, 1, 9, 3] }
+
+### Invalid input (expects 400)
+POST {{host}}/api/visualize/dsa.sorting.bubble/steps
+Content-Type: application/json
+
+{ "array": [5] }

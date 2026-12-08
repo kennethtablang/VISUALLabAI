@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# Node / Vite
+node_modules/
+dist/
+
+# Secrets — API keys belong in user-secrets or environment variables (GW-16)
+appsettings.*.local.json
+*.env
+.env*
